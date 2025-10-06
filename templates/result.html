@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Quiz Over!</h1>
+        <p>Your Score: <strong>{{ score }}</strong></p>
+        <p>High Score: <strong>{{ high_score }}</strong></p>
+        <div class="message">{{ message }}</div>
+
+        <!-- Proper button using form -->
+        <form action="{{ url_for('index') }}">
+            <button type="submit" class="play-again">Play Again</button>
+        </form>
+    </div>
+</body>
+</html>

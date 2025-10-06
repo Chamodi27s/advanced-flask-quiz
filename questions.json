@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the purpose of the SDLC?",
+    "options": ["Software Design Life Cycle", "Software Development Life Cycle", "System Deployment Lifecycle", "System Design Life Cycle"],
+    "answer": "Software Development Life Cycle"
+  },
+  {
+    "question": "Which OOP concept allows objects to take many forms?",
+    "options": ["Inheritance", "Polymorphism", "Encapsulation", "Abstraction"],
+    "answer": "Polymorphism"
+  },
+  {
+    "question": "Which design pattern ensures a class has only one instance?",
+    "options": ["Observer", "Factory", "Singleton", "Strategy"],
+    "answer": "Singleton"
+  },
+  {
+    "question": "Which phase comes first in SDLC?",
+    "options": ["Design", "Requirements", "Testing", "Deployment"],
+    "answer": "Requirements"
+  },
+  {
+    "question": "In Agile, what is a sprint?",
+    "options": ["Long project phase", "Short iteration", "Documentation phase", "Testing phase"],
+    "answer": "Short iteration"
+  },
+  {
+    "question": "Which Git command is used to commit changes?",
+    "options": ["git push", "git pull", "git commit", "git clone"],
+    "answer": "git commit"
+  },
+  {
+    "question": "Which SQL command is used to retrieve data?",
+    "options": ["SELECT", "UPDATE", "DELETE", "INSERT"],
+    "answer": "SELECT"
+  },
+  {
+    "question": "Unit testing focuses on testing?",
+    "options": ["Entire system", "Integration points", "Individual units", "Deployment process"],
+    "answer": "Individual units"
+  },
+  {
+    "question": "Which diagram shows class relationships in UML?",
+    "options": ["Sequence", "Class", "Activity", "Use Case"],
+    "answer": "Class"
+  },
+  {
+    "question": "MVC stands for?",
+    "options": ["Model View Controller", "Module Version Control", "Master View Class", "Model Version Control"],
+    "answer": "Model View Controller"
+  },
+  {
+    "question": "Which keyword in Java declares a constant?",
+    "options": ["final", "const", "let", "var"],
+    "answer": "final"
+  },
+  {
+    "question": "Which of these is NOT a Software Testing type?",
+    "options": ["Unit Testing", "Integration Testing", "Regression Testing", "Code Compiling"],
+    "answer": "Code Compiling"
+  },
+  {
+    "question": "Which Agile methodology uses sprints and scrum meetings?",
+    "options": ["Waterfall", "Scrum", "RAD", "Spiral"],
+    "answer": "Scrum"
+  },
+  {
+    "question": "Which pattern is used to create families of related objects?",
+    "options": ["Abstract Factory", "Singleton", "Observer", "Builder"],
+    "answer": "Abstract Factory"
+  },
+  {
+    "question": "What is the main purpose of encapsulation?",
+    "options": ["Hide data", "Inheritance", "Polymorphism", "Overloading"],
+    "answer": "Hide data"
+  },
+  {
+    "question": "In DevOps, CI stands for?",
+    "options": ["Continuous Integration", "Continuous Improvement", "Code Integration", "Continuous Inspection"],
+    "answer": "Continuous Integration"
+  },
+  {
+    "question": "Which HTTP method is used to send data to a server?",
+    "options": ["GET", "POST", "PUT", "DELETE"],
+    "answer": "POST"
+  },
+  {
+    "question": "Which tool is commonly used for version control?",
+    "options": ["Docker", "Git", "Jenkins", "Kubernetes"],
+    "answer": "Git"
+  },
+  {
+    "question": "Which of the following is a relational database?",
+    "options": ["MongoDB", "MySQL", "Cassandra", "Redis"],
+    "answer": "MySQL"
+  },
+  {
+    "question": "Which is NOT a principle of SOLID in OOP?",
+    "options": ["Single Responsibility", "Open/Closed", "Liskov Substitution", "Rapid Deployment"],
+    "answer": "Rapid Deployment"
+  }
+]
